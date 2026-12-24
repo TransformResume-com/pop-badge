@@ -17,6 +17,14 @@ A bold two-column resume with a huge stacked name, round badges before light-blu
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+A bold two-column resume with a huge stacked name, round badges before light-blue section titles and a roomy, airy body.
+
+## Keywords
+
+Pop Badge resume template, Pop Badge resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
